@@ -1,6 +1,6 @@
 # AzuWorkflows
 
-> Language: **English** | [繁體中文](README.zh-Hant.md) | [日本語](README.ja.md)
+> Language: **English** | [繁體中文](Home.zh-Hant) | [日本語](Home.ja)
 
 Reusable GitHub Actions workflows, a universal log-driven release & version engine, and a zero-dependency local GUI tools hub built for `AZUSTOCK` repositories and any external GitHub project.
 
@@ -62,7 +62,7 @@ jobs:
       DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
 ```
 
-More templates are available under [`examples/`](examples/).
+More templates are available under [`examples/`](https://github.com/AZUSTOCK/azu-workflows/tree/main/examples).
 
 ## Release Artifacts
 
@@ -106,7 +106,7 @@ To launch a Project Hub locked to a single external repository, run `python -m t
 
 > Hub also includes an interactive **Guided Scenario Wizard & Quick Reference** (`Ctrl+K` Command Palette, persistent drag-resizable panes/modals with viewport reclamping, and Preferences Export/Import), active-project-synced **Build & Verification Tasks** & **Visual Unit Test Runner** (both follow the top-right global project switcher with per-repo isolated state, live progress streaming, Master-Detail split, KPI filters, and single-test/module re-runs), shared **Full-Workbench Expand** (Test Runner, CLI Console & GitHub Actions CI panel, `Esc` to exit), one-click **Rerun Failed** on failed GitHub Actions runs (`gh` CLI), and **Local Backup Restore** + **Prune Backups >30d** in the Backup Manager.
 
-See [Local Tools Guide (EN)](tools/GUIDE.md) | [本機工具指南 (繁體中文)](tools/GUIDE.zh-Hant.md) for shortcuts and detailed usage.
+See [Local Tools Guide (EN)](GUIDE) | [本機工具指南 (繁體中文)](GUIDE.zh-Hant) for shortcuts and detailed usage.
 
 ## Testing
 
@@ -123,7 +123,7 @@ python -m tests.run_tests
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](https://github.com/AZUSTOCK/azu-workflows/blob/main/LICENSE).
 
 ### Third-Party Credits
 
